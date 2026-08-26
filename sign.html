@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="description" content="Create account eduhub page">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Create account eduhub</title>
+        <link rel="stylesheet" href="main.css">
+        <link rel="icon" href="img/logo.png">
+    </head>
+    <body>
+        <figure>
+            <img src="img/logo.png" alt="Eduhub logo" loading="lazy" width="90">
+            <figcaption>
+                <h1>Eduhub</h1>
+            </figcaption>
+        </figure>
+        <fieldset>
+            <legend><h2>Create new account</h2></legend>
+            <form action="https://httpbin.org/post" method="post">
+                <h3>Name</h3>
+                <label for="firstname"></label>
+                <input type="text" name="firstname" id="firstname" placeholder="Firstname" autocomplete="on" required>
+                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                <label for="lastname"></label>
+                <input type="text" name="lastname" id="lastname" placeholder="Lastname" autocomplete="on" required>
+                <br>
+                <h3>Email address</h3>
+                <label for="mail3"></label>
+                <input type="email" name="mail3" id="mail3" placeholder="Email address" autocomplete="on" required>
+                <h3>phone number</h3>
+                <label for="phone3"></label>
+                <input type="tel" name="phone" id="phone3" placeholder="Phone number" autocomplete="on" required>
+                <h3>Birthdate</h3>
+                <label for="birth"></label>
+                <input type="date" name="birth" id="birth" required>
+                <h3>Gender</h3>
+                <input type="radio" name="gender" id="male" value="male">
+                <label for="male">male</label>
+                <br>
+                <input type="radio" name="gender" id="female" value="female">
+                <label for="female">female</label>
+                <h3>Personal photo</h3>
+                <label for="photo"></label>
+                <input type="file" name="photo" id="photo" accept="image/*" required>
+                <h3>Password</h3>
+                <label for="password3"></label>
+                <input type="password" name="password3" id="password3" required minlength="8">
+                <p>
+                <button type="submit">Create account</button>
+                <button type="reset">Reset</button>
+                </p>
+                <ul>
+                    <li>
+                        <a href="log.html">Login</a>
+                    </li>
+                    <li>
+                        <a href="index.html">Back home</a>
+                    </li>
+                </ul>
+
+
+            </form>
+        </fieldset>
+    </body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="description" content="Eduhub log in page">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Eduhub log in</title>
+        <link rel="icon" href="img/logo.png">
+        <link rel="stylesheet" href="main.css">
+    </head>
+    <body>
+        <figure>
+            <img src="img/logo.png" alt="Eduhub logo" loading="lazy" width="90">
+            <figcaption>
+                <h1>Eduhub</h1>
+            </figcaption>
+        </figure>
+        <fieldset>
+            <legend><h2>log in to eduhub</h2></legend>
+            <form action="https://httpbin.org/post" method="post">
+                <p>
+                    <h2>
+                        Email address
+                    </h2>
+                    <label for="mail1"></label>
+                    <input type="email" id="mail1" name="mail1" placeholder="Email address" required autocomplete="on">
+                </p>
+                <p>
+                    <h2>
+                        Password
+                    </h2>
+                    <label for="password"></label>
+                    <input type="password" name="password" id="password" placeholder="password" required>
+                </p>
+                <p>
+                <button type="submit">Log in</button>
+                &nbsp;
+                <button type="reset">Reset</button>
+                </p>
+                
+                    <ul>
+                        <li>
+                            <a href="sign.html">Sign up</a>
+                        </li>
+                        <li>
+                            <a href="index.html">Back home</a>
+                        </li>
+                    </ul>
+                
+            </form>
+        </fieldset>
+    </body>
+</html>
